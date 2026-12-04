@@ -1,0 +1,1351 @@
+{
+  "format": "marikultur-best-sites/1",
+  "aoi": "marmara",
+  "layer_id": "suitability_scores",
+  "scale": {
+    "score_max": 250
+  },
+  "method": {
+    "top_n": 5,
+    "min_cells": 4,
+    "connectivity": 8,
+    "excluded": "left_out",
+    "uncertain": "share",
+    "conditional": "share",
+    "uncertain_share_max": 0.5,
+    "order": [
+      "uncertain_high asc",
+      "score_mean desc",
+      "cells desc"
+    ],
+    "class": "highest_class_with_patch",
+    "support": "mean sqrt(c_model*c_land)",
+    "rules": "all_on"
+  },
+  "series": {
+    "mytilus_galloprovincialis.bivalve_longline": {
+      "species": "mytilus_galloprovincialis",
+      "tech_class": "bivalve_longline",
+      "system": "bivalve_longline",
+      "excluded_mask": true,
+      "months": {
+        "m01": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m02": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m03": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m04": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m05": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m06": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.7255,
+              "lat": 40.7547,
+              "bbox": [
+                29.5188,
+                40.6906,
+                29.9323,
+                40.7802
+              ],
+              "cells": 6323,
+              "area_km2": 64.353,
+              "score_mean": 242.37,
+              "score_max": 250,
+              "support": 0.252,
+              "uncertain_share": 0.477,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 28.8818,
+              "lat": 40.9422,
+              "bbox": [
+                28.201,
+                40.7458,
+                29.4969,
+                41.0729
+              ],
+              "cells": 25881,
+              "area_km2": 262.636,
+              "score_mean": 241.21,
+              "score_max": 250,
+              "support": 0.866,
+              "uncertain_share": 0.128,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.2016,
+              "lat": 40.6609,
+              "bbox": [
+                29.1479,
+                40.6562,
+                29.2479,
+                40.6656
+              ],
+              "cells": 374,
+              "area_km2": 3.811,
+              "score_mean": 240.61,
+              "score_max": 250,
+              "support": 0.722,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m07": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 29.0453,
+              "lat": 41.0495,
+              "bbox": [
+                29.0385,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 181,
+              "area_km2": 1.833,
+              "score_mean": 224.47,
+              "score_max": 228,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.062,
+              "lat": 41.0911,
+              "bbox": [
+                29.0594,
+                41.0865,
+                29.0646,
+                41.1
+              ],
+              "cells": 26,
+              "area_km2": 0.263,
+              "score_mean": 222.5,
+              "score_max": 223,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 16,
+              "area_km2": 0.162,
+              "score_mean": 220.5,
+              "score_max": 223,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0578,
+              "lat": 41.0964,
+              "bbox": [
+                29.0573,
+                41.0938,
+                29.0594,
+                41.101
+              ],
+              "cells": 8,
+              "area_km2": 0.081,
+              "score_mean": 213.12,
+              "score_max": 223,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0016,
+              "lat": 41.0005,
+              "bbox": [
+                28.9,
+                40.85,
+                29.15,
+                41.0469
+              ],
+              "cells": 8083,
+              "area_km2": 82.022,
+              "score_mean": 210.05,
+              "score_max": 228,
+              "support": 0.871,
+              "uncertain_share": 0.055,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m08": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 29.0016,
+              "lat": 41.0005,
+              "bbox": [
+                28.9844,
+                40.95,
+                29.0542,
+                41.0469
+              ],
+              "cells": 1287,
+              "area_km2": 13.051,
+              "score_mean": 203.5,
+              "score_max": 205,
+              "support": 0.822,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0443,
+              "lat": 41.0495,
+              "bbox": [
+                29.0396,
+                41.0469,
+                29.05,
+                41.0656
+              ],
+              "cells": 116,
+              "area_km2": 1.175,
+              "score_mean": 202.24,
+              "score_max": 205,
+              "support": 0.368,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0495,
+              "lat": 41.0734,
+              "bbox": [
+                29.049,
+                41.0698,
+                29.05,
+                41.076
+              ],
+              "cells": 6,
+              "area_km2": 0.061,
+              "score_mean": 202.0,
+              "score_max": 202,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.7505,
+              "lat": 40.7422,
+              "bbox": [
+                29.75,
+                40.7406,
+                29.7521,
+                40.7438
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 200.0,
+              "score_max": 200,
+              "support": 0.17,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.9005,
+              "lat": 40.737,
+              "bbox": [
+                29.75,
+                40.7188,
+                29.9312,
+                40.7531
+              ],
+              "cells": 2314,
+              "area_km2": 23.552,
+              "score_mean": 210.69,
+              "score_max": 216,
+              "support": 0.095,
+              "uncertain_share": 0.647,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": true
+            }
+          ]
+        },
+        "m09": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.7255,
+              "lat": 40.7547,
+              "bbox": [
+                29.5188,
+                40.6906,
+                29.9323,
+                40.7802
+              ],
+              "cells": 6323,
+              "area_km2": 64.353,
+              "score_mean": 242.37,
+              "score_max": 250,
+              "support": 0.252,
+              "uncertain_share": 0.477,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 26.4589,
+              "lat": 40.2047,
+              "bbox": [
+                26.2323,
+                40.05,
+                26.65,
+                40.3448
+              ],
+              "cells": 9493,
+              "area_km2": 97.377,
+              "score_mean": 239.9,
+              "score_max": 250,
+              "support": 0.708,
+              "uncertain_share": 0.027,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.3859,
+              "lat": 40.7036,
+              "bbox": [
+                29.25,
+                40.6604,
+                29.4906,
+                40.7385
+              ],
+              "cells": 1531,
+              "area_km2": 15.592,
+              "score_mean": 239.32,
+              "score_max": 250,
+              "support": 0.774,
+              "uncertain_share": 0.176,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m10": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m11": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "m12": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 27.7401,
+              "lat": 40.4536,
+              "bbox": [
+                27.7396,
+                40.4521,
+                27.7417,
+                40.4542
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 250.0,
+              "score_max": 250,
+              "support": 0.851,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": null,
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.6516,
+              "lat": 40.4568,
+              "bbox": [
+                27.65,
+                40.4552,
+                27.6521,
+                40.4583
+              ],
+              "cells": 4,
+              "area_km2": 0.041,
+              "score_mean": 247.75,
+              "score_max": 250,
+              "support": 0.986,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0474,
+              "lat": 41.0609,
+              "bbox": [
+                29.0375,
+                41.0469,
+                29.0562,
+                41.0781
+              ],
+              "cells": 189,
+              "area_km2": 1.914,
+              "score_mean": 246.48,
+              "score_max": 250,
+              "support": 0.379,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 27.7443,
+              "lat": 40.5203,
+              "bbox": [
+                27.7427,
+                40.5177,
+                27.7458,
+                40.5219
+              ],
+              "cells": 10,
+              "area_km2": 0.102,
+              "score_mean": 246.0,
+              "score_max": 250,
+              "support": 0.529,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0609,
+              "lat": 41.0786,
+              "bbox": [
+                29.0573,
+                41.076,
+                29.0625,
+                41.0813
+              ],
+              "cells": 18,
+              "area_km2": 0.182,
+              "score_mean": 244.11,
+              "score_max": 250,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "depth_preference",
+              "uncertain_high": false
+            }
+          ]
+        },
+        "annual": {
+          "cells_considered": 269952,
+          "class_id": 5,
+          "sites": [
+            {
+              "lon": 29.0016,
+              "lat": 41.0005,
+              "bbox": [
+                28.9844,
+                40.95,
+                29.0542,
+                41.0469
+              ],
+              "cells": 1287,
+              "area_km2": 13.051,
+              "score_mean": 203.5,
+              "score_max": 205,
+              "support": 0.822,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0443,
+              "lat": 41.0495,
+              "bbox": [
+                29.0396,
+                41.0469,
+                29.05,
+                41.0656
+              ],
+              "cells": 116,
+              "area_km2": 1.175,
+              "score_mean": 202.24,
+              "score_max": 205,
+              "support": 0.368,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.0495,
+              "lat": 41.0734,
+              "bbox": [
+                29.049,
+                41.0698,
+                29.05,
+                41.076
+              ],
+              "cells": 6,
+              "area_km2": 0.061,
+              "score_mean": 202.0,
+              "score_max": 202,
+              "support": 0.41,
+              "uncertain_share": 0.0,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": false
+            },
+            {
+              "lon": 29.9005,
+              "lat": 40.738,
+              "bbox": [
+                29.8,
+                40.7219,
+                29.9302,
+                40.7521
+              ],
+              "cells": 1850,
+              "area_km2": 18.829,
+              "score_mean": 209.7,
+              "score_max": 213,
+              "support": 0.082,
+              "uncertain_share": 0.578,
+              "conditional_share": 1.0,
+              "limiting": "temperature_c",
+              "uncertain_high": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "provenance": {
+    "generated_by": "marikultur export build",
+    "config_git_hash": "c52981e714752dabd8b14abf12aa7840ad851412",
+    "score_item": "layer:suitability_scores@marmara",
+    "mask_item": "layer:exclusion_masks@marmara",
+    "score_files_sha256": {
+      "score.mytilus_galloprovincialis.bivalve_longline.annual": "4242858f492075cfa013eb3a8a12ab2ea998688f631b608f694d7ca23b8bd87f",
+      "score.mytilus_galloprovincialis.bivalve_longline.m01": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m02": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m03": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m04": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m05": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m06": "41c4708ae09d74e809323cb7619973c21ac76981bed4f794e5aa1eab96fadfbe",
+      "score.mytilus_galloprovincialis.bivalve_longline.m07": "fe50a008f40c0a07bab908c26270b81381e993ce051cdbc80fd2648b05e81828",
+      "score.mytilus_galloprovincialis.bivalve_longline.m08": "33379957839d30fb71090203cca197b02431b29b00ff43cef6f4a42729284a53",
+      "score.mytilus_galloprovincialis.bivalve_longline.m09": "11075f468b0231882479cccbbba8c26fc6cb44deb779a97b35cfe146358e71f1",
+      "score.mytilus_galloprovincialis.bivalve_longline.m10": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m11": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "score.mytilus_galloprovincialis.bivalve_longline.m12": "8544d7b894f9ad860e18c64abb3e9dac391b0267e14601f2d93c84cd9f953774",
+      "quality": "33de5807137f7bfc795efb339701590c50cf49572fee61ecb4753a5d527d548f"
+    }
+  }
+}
